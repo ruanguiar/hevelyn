@@ -1,0 +1,238 @@
+<!DOCTYPE html>
+<html lang="pt-PT">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Uso Seguro: Ácido Acetilcisteína</title>
+    <!-- Framework para layout responsivo -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Fontes profissionais: Montserrat para títulos e Open Sans para leitura -->
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@700;800;900&family=Open+Sans:wght@400;600;700&display=swap" rel="stylesheet">
+    
+    <style>
+        /* Variáveis de Cores do Projeto */
+        :root {
+            --azul-royal: #4169E1;
+            --turquesa: #00A4BD;
+            --azul-escuro: #002D62;
+            --fundo: #f8fafc;
+        }
+
+        body {
+            font-family: 'Open Sans', sans-serif;
+            background-color: var(--fundo);
+            color: var(--azul-escuro);
+            margin: 0;
+            scroll-behavior: smooth;
+        }
+
+        /* Tipografia inspirada no panfleto - Tamanho Ajustado para Equilíbrio */
+        .titulo-panfleto {
+            font-family: 'Montserrat', sans-serif;
+            font-weight: 900;
+            line-height: 1.1;
+            text-transform: uppercase;
+            letter-spacing: -2px; 
+            color: var(--azul-royal);
+            text-align: left;
+        }
+
+        .credito-destaque {
+            font-family: 'Montserrat', sans-serif;
+            font-weight: 700;
+            color: var(--turquesa);
+            text-transform: uppercase;
+            letter-spacing: 2px;
+        }
+
+        /* Estilização dos Blocos */
+        .hero-container {
+            background: linear-gradient(135deg, #ffffff 0%, #f0f7ff 100%);
+            border-bottom: 6px solid var(--turquesa);
+        }
+
+        .card-topico {
+            background: white;
+            border-left: 8px solid var(--turquesa);
+            border-radius: 0 15px 15px 0;
+            transition: all 0.4s ease;
+            opacity: 0;
+            transform: translateY(20px);
+        }
+
+        .card-topico.active {
+            opacity: 1;
+            transform: translateY(0);
+        }
+
+        .card-topico:hover {
+            border-left-color: var(--azul-royal);
+            box-shadow: 0 10px 25px rgba(0,0,0,0.08);
+        }
+
+        .alerta-caixa {
+            background: linear-gradient(45deg, var(--azul-royal), var(--azul-escuro));
+            color: white;
+            border-radius: 24px;
+        }
+
+        .botao-emergencia {
+            background-color: var(--turquesa);
+            transition: all 0.3s ease;
+        }
+
+        .botao-emergencia:hover {
+            transform: scale(1.05);
+            filter: brightness(1.1);
+        }
+
+        /* Ajustes Mobile */
+        @media (max-width: 768px) {
+            .titulo-panfleto {
+                font-size: 2.2rem;
+                letter-spacing: -1px;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Cabeçalho Principal (Hero) -->
+    <header class="hero-container pt-12 pb-16 px-6">
+        <div class="max-w-6xl mx-auto flex flex-col items-start gap-8 relative z-10">
+            
+            <!-- Texto Alinhado à Esquerda -->
+            <div class="w-full">
+                <p class="credito-destaque mb-4 text-sm md:text-base">Projeto de Conscientização Sanitária</p>
+                <h1 class="titulo-panfleto text-4xl md:text-5xl lg:text-5xl mb-6">
+                    O SEU GUIA DE USO<br>
+                    CONSCIENTE E<br>
+                    SEGURO DO<br>
+                    <span class="text-slate-900">ÁCIDO ACETILCISTEÍNA</span>
+                </h1>
+                <div class="w-32 h-2 bg-cyan-500 mb-8"></div>
+                <p class="text-lg md:text-xl text-slate-600 font-semibold max-w-3xl leading-relaxed">
+                    A Acetilcisteína é um aliado potente no tratamento respiratório, mas o seu uso exige responsabilidade. Entenda como funciona, as dosagens corretas e os cuidados essenciais para a sua saúde.
+                </p>
+            </div>
+        </div>
+    </header>
+
+    <!-- Conteúdo em Tópicos Aprofundados -->
+    <main class="max-w-5xl mx-auto py-16 px-6">
+        
+        <div class="grid gap-12">
+            
+            <!-- Tópico 1 -->
+            <section class="card-topico p-8 shadow-sm">
+                <h2 class="text-2xl font-bold text-blue-800 mb-4 flex items-center gap-3">
+                    <span class="text-3xl"/span> Entendendo o Medicamento
+                </h2>
+                <div class="text-slate-700 leading-relaxed space-y-4">
+                    <p>
+                        O <strong>Ácido Acetilcisteína</strong> atua como um agente mucolítico potente. O seu mecanismo de ação baseia-se na quebra das pontes de dissulfureto das proteínas do muco, o que reduz significativamente a sua viscosidade. 
+                    </p>
+                    <p>
+                        Ao tornar o catarro mais fluído, o medicamento facilita o batimento dos cílios do epitélio respiratório, permitindo que a secreção seja transportada e expelida através da tosse com muito menos esforço. Além disso, a molécula é precursora da glutationa, um dos principais antioxidantes do organismo, ajudando a proteger os pulmões contra processos inflamatórios severos.
+                    </p>
+                </div>
+            </section>
+
+            <!-- Tópico 2 -->
+            <section class="card-topico p-8 shadow-sm">
+                <h2 class="text-2xl font-bold text-blue-800 mb-4 flex items-center gap-3">
+                    <span class="text-3xl"/span> Riscos e Contraindicações
+                </h2>
+                <div class="text-slate-700 leading-relaxed space-y-4">
+                    <p>
+                        Embora seja um fármaco comum, o seu uso indiscriminado ou sem orientação técnica apresenta riscos reais:
+                    </p>
+                    <ul class="grid md:grid-cols-2 gap-4 font-semibold">
+                        <li class="bg-slate-50 p-4 rounded-lg border-l-4 border-red-400">
+                            <strong>Histórico Gástrico:</strong> Pessoas com úlcera péptica ativa ou gastrite devem evitar o uso, pois o medicamento pode comprometer a barreira mucosa gástrica.
+                        </li>
+                        <li class="bg-slate-50 p-4 rounded-lg border-l-4 border-red-400">
+                            <strong>Interação com Antibióticos:</strong> A acetilcisteína pode inativar certos antibióticos (como penicilinas e cefalosporinas). Deve-se manter um intervalo mínimo de 2 horas entre as tomas.
+                        </li>
+                        <li class="bg-slate-50 p-4 rounded-lg border-l-4 border-red-400">
+                            <strong>Ocultação de Sintomas:</strong> Utilizar mucolíticos para tratar tosse persistente sem diagnóstico médico pode mascarar condições graves, como infecções bacterianas ou insuficiência cardíaca.
+                        </li>
+                        <li class="bg-slate-50 p-4 rounded-lg border-l-4 border-red-400">
+                            <strong>Restrição de Horário:</strong> Recomenda-se não administrar o fármaco antes de deitar, para evitar que a fluidificação excessiva do muco provoque engasgos ou tosse produtiva durante o sono.
+                        </li>
+                    </ul>
+                </div>
+            </section>
+
+            <!-- Tópico 3 -->
+            <section class="card-topico p-8 shadow-sm">
+                <h2 class="text-2xl font-bold text-blue-800 mb-4 flex items-center gap-3">
+                    <span class="text-3xl"/span> Melhores Práticas de Uso
+                </h2>
+                <div class="grid md:grid-cols-2 gap-6 text-slate-700">
+                    <div class="bg-blue-50 p-6 rounded-xl border border-blue-100">
+                        <h4 class="font-bold text-blue-900 mb-2 underline">Seguir a Prescrição</h4>
+                        <p>A dosagem deve ser individualizada. Respeite sempre as orientações do farmaceêutico ou médico e não interrompa o tratamento mal sinta as primeiras melhoras.</p>
+                    </div>
+                    <div class="bg-blue-50 p-6 rounded-xl border border-blue-100">
+                        <h4 class="font-bold text-blue-900 mb-2 underline">Importância da Hidratação</h4>
+                        <p>A eficácia da acetilcisteína está diretamente ligada ao nível de hidratação do paciente. Beber bastante água durante o dia ajuda o fármaco a realizar a fluidificação do muco com sucesso.</p>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Alerta Centralizado -->
+            <section class="alerta-caixa p-10 md:p-14 text-center shadow-2xl">
+                <h3 class="text-2xl md:text-3xl font-black mb-4 uppercase tracking-tighter italic">Sinais de Alerta</h3>
+                <p class="text-blue-50 mb-8 text-lg md:text-xl max-w-3xl mx-auto leading-relaxed">
+                    Se apresentar dificuldade respiratória súbita, inchaço no rosto, urticária ou sensação de aperto no peito, interrompa o uso imediatamente, em casos de emergência ligue 192.
+                </p>
+                <div class="flex justify-center">
+                    <a href="tel:192" 
+                    </a>
+                </div>
+            </section>
+
+        </div>
+    </main>
+
+    <!-- Rodapé: Créditos Oficiais -->
+    <footer class="bg-slate-950 text-white py-16 px-6 border-t-4 border-blue-600">
+        <div class="max-w-4xl mx-auto text-center">
+            <div class="mb-10">
+                <p class="text-turquesa font-bold text-xs tracking-[0.3em] uppercase mb-4">Realização Institucional</p>
+                <h2 class="text-4xl md:text-5xl font-black italic tracking-tighter mb-2">UNIFAMMA</h2>
+                <p class="text-lg md:text-xl text-slate-400 font-semibold">
+                    Coordenação do Projeto: <br class="md:hidden">
+                    <span class="text-white">Farmacêutica Hevelyn Karine de A.</span>
+                </p>
+            </div>
+            
+            <div class="w-24 h-px bg-slate-800 mx-auto mb-8"></div>
+            
+            <p class="text-sm text-slate-500 italic max-w-lg mx-auto leading-relaxed">
+                Este material é meramente educativo. Nunca altere a dosagem de seus medicamentos sem a consulta prévia de um profissional de saúde qualificado.
+            </p>
+        </div>
+    </footer>
+
+    <!-- Lógica JavaScript para Animações -->
+    <script>
+        function handleScrollAnimation() {
+            const cards = document.querySelectorAll('.card-topico');
+            const triggerBottom = window.innerHeight * 0.9;
+
+            cards.forEach(card => {
+                const cardTop = card.getBoundingClientRect().top;
+                if(cardTop < triggerBottom) {
+                    card.classList.add('active');
+                }
+            });
+        }
+
+        window.addEventListener('scroll', handleScrollAnimation);
+        window.onload = handleScrollAnimation;
+    </script>
+
+</body>
+</html>
